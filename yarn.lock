@@ -3942,21 +3942,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@unhead/bundler@npm:3.5.0":
-  version: 3.5.0
-  resolution: "@unhead/bundler@npm:3.5.0"
+"@unhead/bundler@npm:3.5.2":
+  version: 3.5.2
+  resolution: "@unhead/bundler@npm:3.5.2"
   dependencies:
     magic-string: "npm:^1.3.1"
     oxc-walker: "npm:^1.1.1"
     unplugin: "npm:^3.3.0"
   peerDependencies:
-    "@unhead/cli": ^3.5.0
+    "@unhead/cli": ^3.5.2
     "@vitejs/devtools-kit": ^0.7.6
     esbuild: ">=0.17.0"
     lightningcss: ">=1.20.0"
     oxc-parser: ">=0.98.0"
     rolldown: ">=1.0.0"
-    unhead: ^3.5.0
+    unhead: ^3.5.2
     vite: ">=6.4.6"
     webpack: ">=5.0.0"
   peerDependenciesMeta:
@@ -3976,7 +3976,7 @@ __metadata:
       optional: true
     webpack:
       optional: true
-  checksum: 10c0/4c09781d29a95d7fc10af28dffa8820a4f355ab8909840237cbdd1e94c9db4af3fff5ca0ceece1a8459754ea1afe87b2a74d57e2e7c923ca57367bcd1cd060c4
+  checksum: 10c0/256fe3bd18b37fe628c28896043980a413ec8d6986f9658be5952d0410cae7a227212c24bbc9bab16f608528708d309a4d78338d916c825c8c9d10c4b8abe211
   languageName: node
   linkType: hard
 
@@ -4001,13 +4001,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@unhead/vue@npm:^3.5.0":
-  version: 3.5.0
-  resolution: "@unhead/vue@npm:3.5.0"
+"@unhead/vue@npm:^3.5.2":
+  version: 3.5.2
+  resolution: "@unhead/vue@npm:3.5.2"
   dependencies:
-    "@unhead/bundler": "npm:3.5.0"
+    "@unhead/bundler": "npm:3.5.2"
     hookable: "npm:^6.1.1"
-    unhead: "npm:3.5.0"
+    unhead: "npm:3.5.2"
     unplugin: "npm:^3.3.0"
   peerDependencies:
     vite: ">=6.4.6"
@@ -4018,7 +4018,7 @@ __metadata:
       optional: true
     webpack:
       optional: true
-  checksum: 10c0/d72b933e5984fbda8672affd38b02495970dbe746ae6979d3cb5849fc94b61bb18c61a9d77366fa4e5516755598411b5454bda4a42a5cce291a92f5f457d2e17
+  checksum: 10c0/04b316a17fda475a7d099f5af0f6a57c2173ea5224cb7b081d1dc458fa8e1502a794f5c7b15cc9c2474f5c3148a24074927c1456912f0fb420151e72a4addb31
   languageName: node
   linkType: hard
 
@@ -11823,7 +11823,7 @@ __metadata:
     "@nuxtjs/eslint-config-typescript": "npm:^12.1.0"
     "@pinia/nuxt": "npm:^1.0.3"
     "@playwright/test": "npm:1.65.1"
-    "@unhead/vue": "npm:^3.5.0"
+    "@unhead/vue": "npm:^3.5.2"
     "@visitscotland/component-library": "npm:5.85.0"
     "@vue/devtools-api": "npm:^8.1.5"
     "@vue/eslint-config-airbnb": "npm:^8.0.0"
@@ -15509,9 +15509,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"unhead@npm:3.5.0":
-  version: 3.5.0
-  resolution: "unhead@npm:3.5.0"
+"unhead@npm:3.5.2":
+  version: 3.5.2
+  resolution: "unhead@npm:3.5.2"
   dependencies:
     hookable: "npm:^6.1.1"
     unplugin: "npm:^3.3.0"
@@ -15520,7 +15520,7 @@ __metadata:
   peerDependenciesMeta:
     vite:
       optional: true
-  checksum: 10c0/0c281729fd3fe6746d8551c4815f98cbb63fb4747f48c7cc6bbb5dac1ce579ff14f69b519fd23344944cac9a42bc34df023381487311ce25e68d07f38400525e
+  checksum: 10c0/5394aa2efda35f9a8d8ead3ab6fd649e425d161f315d2d27d9a20125bd30afa9e66b58f873080bbd855db9affa191eaa1bfcd768c973f88cd70b8f1818bbf140
   languageName: node
   linkType: hard
 
