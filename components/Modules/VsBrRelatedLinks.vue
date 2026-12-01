@@ -23,7 +23,7 @@
                                 class="mt-125 mx-075"
                                 variant="subtle"
                             >
-                                Article
+                                {{ link.contentType }}q
                             </VsBadge>
                         </template>
 
