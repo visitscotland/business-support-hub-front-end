@@ -113,7 +113,7 @@
             <div class="mt-150">
                 <template v-if="data.results && data.results.length > 0">
                     <VsBrEventCard
-                        v-for="(result, index) in data.results"
+                        v-for="(result, index) in featuredFirstResults"
                         :key="`${result.title}-${index}`"
                         :cta-href="result.cta.link"
                         :cta-icon="setIcon(result.cta.type)"
@@ -237,6 +237,25 @@ type SelectedFilter = {
     value: boolean;
 };
 
+type Result = {
+    anchor?: string;
+    contact?: string;
+    cta?: {
+        label: string;
+        link: string;
+        type: string;
+    };
+    dates: string;
+    featured?: boolean;
+    organiser: string;
+    price: string;
+    registrationDeadline?: string | null;
+    summary: string;
+    times: string;
+    title: string;
+    type: string;
+}
+
 const configStore = useConfigStore();
 const query = ref<any>({
     sort: 'date',
@@ -270,6 +289,12 @@ const { data }: { data: any } = await useFetch(props.eventData.baseEndPoint, {
 
 const totalResults = computed(() => data.value.total);
 const numberOfPages = computed(() => Math.ceil(totalResults.value / data.value.pageSize));
+
+// Extract the feature event, if any, and move it to the start of the results.
+const featuredFirstResults = computed(() => [
+    ...data.value.results.filter((result: Result) => result.featured),
+    ...data.value.results.filter((result: Result) => !result.featured),
+]);
 
 // Update the sort query parameter.
 const updateSort = (event: Event) => {
