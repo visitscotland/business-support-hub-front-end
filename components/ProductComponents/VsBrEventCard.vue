@@ -11,8 +11,7 @@
                     class="mt-075"
                     variant="highlight"
                 >
-                    <!-- TODO: Add "Featured" label from CMS. -->
-                    Featured
+                    {{ configStore.getLabel('events-listings-module', 'featured') }}
                 </VsBadge>
 
                 <VsHeading
@@ -72,6 +71,7 @@ import {
     VsDetail,
     VsHeading,
 } from '@visitscotland/component-library/components';
+import useConfigStore from '~/stores/configStore.ts';
 
 type Props = {
     /** URL for the CTA button. */
@@ -90,6 +90,8 @@ const props = withDefaults(defineProps<Props>(), {
     ctaLabel: undefined,
     isFeatured: false,
 });
+
+const configStore = useConfigStore();
 
 /**
  * Set the icon props for the VsButton component if the `ctaIcon` prop has been

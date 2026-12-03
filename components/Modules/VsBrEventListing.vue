@@ -14,11 +14,10 @@
             >
                 {{ configStore.getLabel('events-listings-module', 'filter') }}
             </VsButton>
-            <!-- TODO: Add Close filters button label from CMS -->
             <VsModal
                 :modal-id="`filterModal-${tabIndex}`"
                 :modal-aria-label="configStore.getLabel('events-listings-module', 'filter')"
-                close-btn-text="Close filters"
+                :close-btn-text="configStore.getLabel('events-listings-module', 'close-filters')"
                 class="event-filter__modal"
                 :key="windowWidth >= MODAL_BREAKPOINT ? 'sidebar' : 'modal'"
                 @hide="modalClose(tabIndex)"
