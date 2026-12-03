@@ -2158,9 +2158,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nuxt/scripts@npm:^1.3.13":
-  version: 1.3.13
-  resolution: "@nuxt/scripts@npm:1.3.13"
+"@nuxt/scripts@npm:^1.3.14":
+  version: 1.3.14
+  resolution: "@nuxt/scripts@npm:1.3.14"
   dependencies:
     "@nuxt/devtools-kit": "npm:^3.2.4"
     "@nuxt/kit": "npm:^4.5.0"
@@ -2217,7 +2217,7 @@ __metadata:
       optional: true
   bin:
     nuxt-scripts: ./bin/cli.mjs
-  checksum: 10c0/48e4a2568e0e66db52d8a28f864accf58c4a914443b88597867d8147ce93fe1e147e33f0c0be55ee2a8377ad31d3a7380581d303a228132998f8669732ad0782
+  checksum: 10c0/758dc386fd1d7619abf2f128ad6aca144c46a6b3fe07fc500efb1ee8b3cd4e7ddfb03729fecee0a24906926b417e6685ceb0c9e6c0dc6d83a77286417358f998
   languageName: node
   linkType: hard
 
@@ -11718,7 +11718,7 @@ __metadata:
     "@bloomreach/spa-sdk": "npm:^28.2.0"
     "@bloomreach/vue3-sdk": "npm:^22.0.5"
     "@nuxt/eslint-config": "npm:^1.17.0"
-    "@nuxt/scripts": "npm:^1.3.13"
+    "@nuxt/scripts": "npm:^1.3.14"
     "@nuxtjs/eslint-config-typescript": "npm:^12.1.0"
     "@pinia/nuxt": "npm:^1.0.3"
     "@playwright/test": "npm:1.65.1"
