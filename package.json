@@ -33,7 +33,7 @@
     "eslint": "^10.16.0",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.2",
-    "nuxt": "^4.7.0"
+    "nuxt": "^4.7.1"
   },
   "dependencies": {
     "@bloomreach/spa-sdk": "^28.2.0",
