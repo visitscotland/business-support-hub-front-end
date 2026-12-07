@@ -10674,20 +10674,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lint-staged@npm:^17.6.2":
-  version: 17.6.2
-  resolution: "lint-staged@npm:17.6.2"
+"lint-staged@npm:^17.6.3":
+  version: 17.6.3
+  resolution: "lint-staged@npm:17.6.3"
   dependencies:
     picomatch: "npm:^4.0.7"
     string-argv: "npm:^0.4.0"
-    tinyexec: "npm:^1.3.1"
+    tinyexec: "npm:^1.4.0"
     yaml: "npm:^2.9.1"
   dependenciesMeta:
     yaml:
       optional: true
   bin:
     lint-staged: bin/lint-staged.js
-  checksum: 10c0/9a5831c45885ae2a3cf6c6eaf16c8313ee746512523d26a5e9d87a78e4d1a1835350f08623e1d34a8aa01e59ea3750d46d1b0a4d188d4ee1208a07d1977be7b5
+  checksum: 10c0/0e80bedea1aa080fbf57eaf82541201a1f181467fccf047f12b7245c082ac47bcc565adac9839f4fb3b0f19e0313b3b635b9cebbf83bd0ad74d7d58910ac020b
   languageName: node
   linkType: hard
 
@@ -11760,7 +11760,7 @@ __metadata:
     cz-conventional-changelog: "npm:^3.3.0"
     eslint: "npm:^10.16.0"
     husky: "npm:^9.1.7"
-    lint-staged: "npm:^17.6.2"
+    lint-staged: "npm:^17.6.3"
     mitt: "npm:^3.0.0"
     nuxt: "npm:^4.7.1"
     nuxt-jsonld: "npm:^3.0.0"
