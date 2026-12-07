@@ -3872,44 +3872,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@unhead/bundler@npm:3.5.3":
-  version: 3.5.3
-  resolution: "@unhead/bundler@npm:3.5.3"
-  dependencies:
-    magic-string: "npm:^1.3.1"
-    oxc-walker: "npm:^1.1.1"
-    unplugin: "npm:^3.3.0"
-  peerDependencies:
-    "@unhead/cli": ^3.5.3
-    "@vitejs/devtools-kit": ^0.7.6
-    esbuild: ">=0.17.0"
-    lightningcss: ">=1.20.0"
-    oxc-parser: ">=0.98.0"
-    rolldown: ">=1.0.0"
-    unhead: ^3.5.3
-    vite: ">=6.4.6"
-    webpack: ">=5.0.0"
-  peerDependenciesMeta:
-    "@unhead/cli":
-      optional: true
-    "@vitejs/devtools-kit":
-      optional: true
-    esbuild:
-      optional: true
-    lightningcss:
-      optional: true
-    oxc-parser:
-      optional: true
-    rolldown:
-      optional: true
-    vite:
-      optional: true
-    webpack:
-      optional: true
-  checksum: 10c0/593fba106db2a67d4a41e1f221da96c7c383b4fa953abcf1e8b6eba42ebea7f57f0c8a7e3b47befd32bff2b653dd050550ee66805d86b6dc0de27fe5a0a2bec5
-  languageName: node
-  linkType: hard
-
 "@unhead/bundler@npm:3.5.4":
   version: 3.5.4
   resolution: "@unhead/bundler@npm:3.5.4"
@@ -3945,26 +3907,6 @@ __metadata:
     webpack:
       optional: true
   checksum: 10c0/f115f844b155f48bccbf8bcd48998ff565b2ac2f2e91e87f93c2321f05a4e9f6efa46d48a5ee3798fd1e56efc0fbda16e1814de6d5c68fb5d93f10c9be2728a7
-  languageName: node
-  linkType: hard
-
-"@unhead/vue@npm:^3.5.3":
-  version: 3.5.3
-  resolution: "@unhead/vue@npm:3.5.3"
-  dependencies:
-    "@unhead/bundler": "npm:3.5.3"
-    unhead: "npm:3.5.3"
-    unplugin: "npm:^3.3.0"
-  peerDependencies:
-    vite: ">=6.4.6"
-    vue: ">=3.5.18"
-    webpack: ">=5.0.0"
-  peerDependenciesMeta:
-    vite:
-      optional: true
-    webpack:
-      optional: true
-  checksum: 10c0/50895803fd251911d012e0ae8951235fb6a234cfb446452f69e8990e1de2b63def02229f359d5c03d30a75c4d1e23cc14ffe0491df1146ee3b8163f84393697c
   languageName: node
   linkType: hard
 
@@ -11750,7 +11692,7 @@ __metadata:
     "@nuxtjs/eslint-config-typescript": "npm:^12.1.0"
     "@pinia/nuxt": "npm:^1.0.3"
     "@playwright/test": "npm:1.65.1"
-    "@unhead/vue": "npm:^3.5.3"
+    "@unhead/vue": "npm:^3.5.4"
     "@visitscotland/component-library": "npm:5.86.0"
     "@vue/devtools-api": "npm:^8.1.5"
     "@vue/eslint-config-airbnb": "npm:^8.0.0"
@@ -15413,21 +15355,6 @@ __metadata:
   dependencies:
     pathe: "npm:^2.0.3"
   checksum: 10c0/7b4e2fb4ad27f18af2f12b9dc083e267bce5eedc304731366ebda7530e19b1fb453d727cf1a86d96c2188c4272cadc4d49383f289b24848e788f4ee84d610a95
-  languageName: node
-  linkType: hard
-
-"unhead@npm:3.5.3":
-  version: 3.5.3
-  resolution: "unhead@npm:3.5.3"
-  dependencies:
-    hookable: "npm:^6.1.1"
-    unplugin: "npm:^3.3.0"
-  peerDependencies:
-    vite: ">=6.4.6"
-  peerDependenciesMeta:
-    vite:
-      optional: true
-  checksum: 10c0/c32b2a1e1665764eef26f71af7611fb43ba083be6a99ea06b1518af08a265d354031dc4fee1beacae5373c08c265e6794fffe80ad5ff0f438b21706fee42357e
   languageName: node
   linkType: hard
 
