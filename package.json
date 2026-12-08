@@ -73,7 +73,7 @@
     "@vue/compiler-sfc": "3.5.44"
   },
   "resolutions": {
-    "@nuxt/cli": "4.1.0",
+    "@nuxt/cli": "4.1.1",
     "minimist": "latest",
     "minimatch": "^10.2.5",
     "lodash": "^4.18.0",
@@ -85,7 +85,7 @@
     "@vue/reactivity": "3.5.45",
     "@vue/runtime-core": "3.5.45",
     "@vue/runtime-dom": "3.5.45",
-    "@vue/server-renderer": "3.5.45",
+    "@vue/server-renderer": "3.5.46",
     "@vue/shared": "3.5.45",
     "vite@npm:^8.0.0": "8.3.4",
     "launch-editor": "2.14.2",
