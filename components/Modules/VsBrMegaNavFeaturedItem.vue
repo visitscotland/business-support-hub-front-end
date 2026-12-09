@@ -1,5 +1,7 @@
 <template>
     <VsMegaNavFeaturedItem
+        :cookies-loaded="cookiesLoaded"
+        :cookies-allowed="cookiesAllowed"
         :link="link.link"
         :alt="link.image.altText"
         :img-url="imageUrl"
@@ -19,11 +21,15 @@
 </template>
 
 <script lang="ts" setup>
+import useVerifyCookies from '~/composables/useVerifyCookies.ts';
+import cookieValues from '~/utls/required-cookies-data.ts';
 import { inject } from 'vue';
 
 import type { Page } from '@bloomreach/spa-sdk';
 
 import { VsMegaNavFeaturedItem } from '@visitscotland/component-library/components';
+
+const { cookiesLoaded, cookiesAllowed } = useVerifyCookies(cookieValues.youtube);
 
 const page: Page | undefined = inject('page');
 
