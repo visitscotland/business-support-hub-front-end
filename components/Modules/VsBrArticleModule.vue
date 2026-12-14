@@ -32,6 +32,8 @@
                 />
 
                 <VsVideo
+                    :cookies-loaded="cookiesLoaded"
+                    :cookies-allowed="cookiesAllowed"
                     v-if="module.video"
                     :video-title="module.video.label"
                     :video-id="module.video.youtubeId
@@ -79,6 +81,8 @@
 </template>
 
 <script lang="ts" setup>
+import useVerifyCookies from '~/composables/useVerifyCookies.ts';
+import cookieValues from '~/utls/required-cookies-data.ts';
 import {
     VsArticle,
     VsArticleSection,
@@ -92,6 +96,8 @@ import VsBrMedia from '~/components/Modules/VsBrMedia.vue';
 import VsBrArticleSidebar from '~/components/Modules/VsBrArticleSidebar.vue';
 import VsBrRichText from '~/components/Modules/VsBrRichText.vue';
 import useConfigStore from '~/stores/configStore.ts';
+
+const { cookiesLoaded, cookiesAllowed } = useVerifyCookies(cookieValues.youtube);
 
 const configStore = useConfigStore();
 

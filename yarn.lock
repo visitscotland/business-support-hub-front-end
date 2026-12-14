@@ -4201,9 +4201,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@visitscotland/component-library@npm:5.87.2":
-  version: 5.87.2
-  resolution: "@visitscotland/component-library@npm:5.87.2"
+"@visitscotland/component-library@npm:^6.0.0":
+  version: 6.0.0
+  resolution: "@visitscotland/component-library@npm:6.0.0"
   dependencies:
     "@floating-ui/dom": "npm:^1.7.6"
     "@googlemaps/js-api-loader": "npm:^2.0.1"
@@ -4231,7 +4231,7 @@ __metadata:
   dependenciesMeta:
     husky:
       built: true
-  checksum: 10c0/ca34ff880ad2458e8632878eecf9524b65bd2f01820ecf9bc79cd3c0a80b6d876b9704d0672a2eab41ec1064f97684e4fc4afa561d4545d0aeae6ebb2ae852d7
+  checksum: 10c0/717ff02eb4b59fe61409e2189b7fae7b93a1b49a024829f5b0ab27cbba049fd3358bb15827d6900ebad4fdff6c98be2550db1d4fd07fa1e7198fe05b2658efeb
   languageName: node
   linkType: hard
 
@@ -11974,7 +11974,7 @@ __metadata:
     "@pinia/nuxt": "npm:^1.0.3"
     "@playwright/test": "npm:1.65.2"
     "@unhead/vue": "npm:^3.5.5"
-    "@visitscotland/component-library": "npm:5.87.2"
+    "@visitscotland/component-library": "npm:^6.0.0"
     "@vue/devtools-api": "npm:^8.1.5"
     "@vue/eslint-config-airbnb": "npm:^8.0.0"
     aws-rum-web: "npm:^3.2.1"

@@ -37,3 +37,20 @@ By default, whenever there is a 500 error message in the page, nuxt loads a very
 ## Documentation (WIP)
 
 https://github.com/visitscotland/business-events-front-end/wiki
+
+## Cookie consent
+
+Cookie consent is owned by the app. The client plugin reads Civic's category consent into
+a shared Pinia snapshot and listens for Civic's GTM data-layer events. Components use
+`useVerifyCookies(cookieValues.youtube)` and pass
+`cookiesLoaded` and `cookiesAllowed` into the component library. Both remain false
+until client hydration completes. CMS preview bypasses consent; local development does not.
+
+The plugin opens Civic when the library dispatches `vs:open-cookie-preferences`.
+For local testing when Civic cannot load, these console assignments reactively bypass
+the manager and category checks; set them back to false to restore consent checks:
+
+```js
+window.bypassCookiesLoaded = true;
+window.bypassCookiesRequired = true;
+```

@@ -42,7 +42,10 @@
 
 <script lang="ts" setup>
 /* eslint no-undef: 0 */
-import { toRefs, provide } from 'vue';
+import {
+    toRefs, provide, watch,
+} from 'vue';
+import { useCookieConsentStore } from '~/stores/cookieConsent.ts';
 import type { Component, Page } from '@bloomreach/spa-sdk';
 import { BrManageContentButton } from '@bloomreach/vue3-sdk';
 
@@ -60,6 +63,14 @@ import VsBrPageViewEvent from '~/components/Utils/VsBrPageViewEvent.vue';
 const props = defineProps<{ component: Component, page: Page }>();
 
 const { component, page } = toRefs(props);
+
+const cookieConsent = useCookieConsentStore();
+watch(() => page.value?.isPreview() ?? false, (preview) => {
+    cookieConsent.preview = preview;
+}, {
+    immediate: true,
+    flush: 'sync',
+});
 
 let pageComponent : any = {
 };

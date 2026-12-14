@@ -57,6 +57,8 @@
                     v-if="menuItem.model.widget && menuItem.model.widget.type === 'FeaturedEvent'"
                 >
                     <VsMegaNavFeaturedEvent
+                        :cookies-loaded="cookiesLoaded"
+                        :cookies-allowed="cookiesAllowed"
                         :source-url="menuItem.model.widget.apiUrl"
                     />
                 </template>
@@ -75,6 +77,8 @@
 </template>
 
 <script lang="ts" setup>
+import useVerifyCookies from '~/composables/useVerifyCookies.ts';
+import cookieValues from '~/utls/required-cookies-data.ts';
 
 import {
     VsAccordion,
@@ -85,6 +89,8 @@ import {
 } from '@visitscotland/component-library/components';
 
 import VsBrMegaNavFeaturedItem from '~/components/Modules/VsBrMegaNavFeaturedItem.vue';
+
+const { cookiesLoaded, cookiesAllowed } = useVerifyCookies(cookieValues.youtube);
 
 const props = defineProps<{ links: any[] }>();
 const links: any = props.links;

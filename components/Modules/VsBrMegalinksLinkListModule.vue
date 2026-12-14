@@ -27,6 +27,8 @@
                 md="6"
             >
                 <VsMegalinkLinkList
+                    :cookies-loaded="cookiesLoaded"
+                    :cookies-allowed="cookiesAllowed"
                     :img-src="link.image ? link.image : ''"
                     :theme="theme"
                     :link-type="link.type"
@@ -82,6 +84,8 @@
 </template>
 
 <script lang="ts" setup>
+import useVerifyCookies from '~/composables/useVerifyCookies.ts';
+import cookieValues from '~/utls/required-cookies-data.ts';
 /* eslint no-undef: 0 */
 
 import { inject } from 'vue';
@@ -100,6 +104,8 @@ import VsBrRichText from '~/components/Modules/VsBrRichText.vue';
 import useConfigStore from '~/stores/configStore.ts';
 
 import formatLink from '~/composables/formatLink.ts';
+
+const { cookiesLoaded, cookiesAllowed } = useVerifyCookies(cookieValues.youtube);
 
 const configStore = useConfigStore();
 
